@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pdf
+*.zip
+*.jpg
+*.png
+*.webp
+*.part
+.env*
+*.log
+screenshots/
+storage_state*.json
+auth*.json
+playwright-report/
+test-results/
